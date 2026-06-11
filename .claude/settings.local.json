@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&h=1080&fit=crop&q=85\" -o hero.webp)",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=900&h=700&fit=crop&q=80\" -o factory.webp)",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&q=80\" -o prod-1.webp)",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&h=600&fit=crop&q=80\" -o prod-2.webp)",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&h=600&fit=crop&q=80\" -o prod-3.webp)",
+      "Bash(awk '{print $5, $9}')",
+      "Bash(file /Users/mario/Downloads/carpinteria-el-cuco-web/assets/img/*.webp)",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(curl -sL \"https://images.unsplash.com/photo-v6uiP2MD6vs?w=1920&h=1080&fit=crop&q=85\" -o _test.jpg)",
+      "WebFetch(domain:www.pexels.com)",
+      "Bash(curl -sL \"https://images.pexels.com/photos/5599753/pexels-photo-5599753.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop\" -o _test.jpg)",
+      "Bash(awk -F: '{print $1\" → \"$2}')",
+      "Bash(curl -sL \"https://images.pexels.com/photos/19962152/pexels-photo-19962152.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop\" -o prod-2.webp)",
+      "Bash(wait)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(brew --version)",
+      "Bash(brew install *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
